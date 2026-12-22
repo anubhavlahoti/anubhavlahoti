@@ -12,6 +12,8 @@ Fifteen years in enterprise product: fraud prevention, AI automation, supply cha
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-0f4c3a?style=flat-square)](https://github.com/anubhavlahoti/bahi-khata) [![SQLite](https://img.shields.io/badge/SQLite-Prisma-1f6b50?style=flat-square)](https://github.com/anubhavlahoti/bahi-khata) [![Ollama](https://img.shields.io/badge/Local_AI-Ollama-c06c3b?style=flat-square)](https://github.com/anubhavlahoti/bahi-khata) [![License](https://img.shields.io/badge/License-MIT-5d6560?style=flat-square)](https://github.com/anubhavlahoti/bahi-khata/blob/main/LICENSE)
 
+[![Bahi-Khata demo: logging an expense by chat, then viewing the budget overview](https://raw.githubusercontent.com/anubhavlahoti/bahi-khata/main/docs/screenshots/demo.gif)](https://github.com/anubhavlahoti/bahi-khata)
+
 - 💬 **Log by chatting:** type or say "Dinner was ₹1,250"
 - 🧾 **Scan receipts:** a local vision model pulls out the merchant, total and items
 - 👥 **Split and settle:** shared spaces for family, flatmates and trips
