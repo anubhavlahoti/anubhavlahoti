@@ -1,16 +1,19 @@
-## Hi there 👋
+# Anubhav Lahoti
 
-<!--
-**anubhavlahoti/anubhavlahoti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build the operating systems behind scaling businesses.
 
-Here are some ideas to get you started:
+Fifteen years in enterprise product: fraud prevention, AI automation, supply chain and ERP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| [Agents](https://github.com/anubhavlahoti/Agents) | AI agents built with Claude. The first, PRD Drafter, turns a problem statement into a structured 10-section PRD | Next.js, TypeScript, Claude |
+| [sql-query-generator](https://github.com/anubhavlahoti/sql-query-generator) | Turns plain English questions into SQL, and asks for clarification when a question is ambiguous | FastAPI, React, Perplexity AI |
+| [llm-concepts](https://github.com/anubhavlahoti/llm-concepts) | Hands-on LLM examples, starting with retrieval-augmented generation | Python, LlamaIndex, Gemini |
+
+## Tech
+
+**Languages:** Python, TypeScript, JavaScript  
+**Frameworks:** Next.js, React, FastAPI, LlamaIndex  
+**AI:** Claude, Gemini, Perplexity
